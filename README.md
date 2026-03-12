@@ -1,1 +1,3 @@
 # Leicarolinadieckmann
+Lei Carolina Dieckmann (Lei n° 12.737/2012) foi criada para combater crimes virtuais no Brasil. Ela tornou crime a invasão de computadores, celulares ou outros dispositivos eletrônicos sem autorização, com o objetivo de roubar, alterar ou divulgar dados pessoais. A lei recebeu esse nome após a atriz Carolina Dieckmann ter fotos pessoais roubadas e divulgadas na internet. Quem comete esse tipo de crime pode receber pena de detenção e multa. A lei tem como objetivo proteger a privacidade e a segurança das pessoas na internet.Lei Carolina Dieckmann .
+conclusão: o vidio mosta que aprender é um processo continuo e que o conhecimento adquirido pode ser aplicado em várias situações do cotidiano.
